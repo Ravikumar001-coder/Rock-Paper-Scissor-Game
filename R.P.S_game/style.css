@@ -1,0 +1,138 @@
+
+        body {
+            background-color: #121212; /* Dark background for a modern feel */
+            color: #f0f0f0; /* Light text color for contrast */
+            font-family: 'Inter', sans-serif; /* Clean, modern font */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Main Heading Style */
+        #heading {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(76, 175, 80, 0.5), 0 0 20px rgba(76, 175, 80, 0.3); /* Subtle neon glow */
+            margin-bottom: 6rem;
+            text-align: center;
+        }
+
+        /* Container for the choice buttons */
+        #options {
+            display: flex;
+            gap: 60px; /* Space between buttons */
+            margin-bottom: 3rem;
+        }
+
+        /* Individual Choice Button Styles */
+        .choice {
+            background-color: #1e1e1e;
+            border: 2px solid #333;
+            border-radius: 50%; /* Makes the button circular */
+            width: 200px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease; /* Smooth transitions for hover effects */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .choice:hover {
+            transform: translateY(-10px); /* Lifts the button on hover */
+            border-color: #4CAF50; /* Green accent on hover */
+            box-shadow: 0 0 25px rgba(76, 175, 80, 0.6); /* Glow effect on hover */
+        }
+        
+        .choice:active {
+            transform: translateY(-5px); /* Slight press down effect */
+        }
+
+        .choice img {
+            width: 210px;
+            height: 200px;
+
+            border-radius: 50%; /* Ensures the image is also circular */
+        }
+
+        /* Scoreboard and Result Section */
+        #result {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .score {
+            display: flex;
+            gap: 80px;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .score p {
+            margin: 0;
+        }
+
+        /* Using a monospaced font for scores to prevent layout shifts */
+        #player-score, #computer-score {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 2rem;
+            color: #4CAF50; /* Accent color for scores */
+            min-width: 30px; /* Ensures space is reserved */
+            display: inline-block;
+            text-align: center;
+        }
+
+        /* Message Container Style */
+        .msg-container {
+            margin-top: 2rem;
+            background-color: #2a2a2a;
+            border-radius: 12px;
+            padding: 15px 30px;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        #message {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 0;
+            color: #f0f0f0;
+            min-height: 25px; /* Prevents layout jump when text changes */
+        }
+        
+        /* Responsive Design for smaller screens */
+        @media (max-width: 600px) {
+            #heading {
+                font-size: 2rem;
+            }
+
+            .choice {
+                width: 90px;
+                height: 90px;
+            }
+
+            .choice img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .score {
+                font-size: 1.2rem;
+                gap: 20px;
+            }
+
+            #player-score, #computer-score {
+                font-size: 1.5rem;
+            }
+
+            #message {
+                font-size: 1rem;
+            }
+        }
+
